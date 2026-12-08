@@ -1,0 +1,680 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+/* Begin PBXFileReference section */
+		C15F71EB79735417847FE23A /* AppConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Core/Constants/AppConstants.swift"; sourceTree = SOURCE_ROOT; };
+		F8AB64B7F07F5AF0BA560921 /* Color+Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Core/Extensions/Color+Theme.swift"; sourceTree = SOURCE_ROOT; };
+		82A3157170FA5053847E487E /* Date+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Core/Extensions/Date+Extensions.swift"; sourceTree = SOURCE_ROOT; };
+		08BD93AEA4C85A0E9D3A4D0B /* Double+Currency.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Core/Extensions/Double+Currency.swift"; sourceTree = SOURCE_ROOT; };
+		A1A1A1A10001000100000005 /* String+EnglishFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Core/Extensions/String+EnglishFormatting.swift"; sourceTree = SOURCE_ROOT; };
+		8D44F73A0A5F50B4B393FAE1 /* BiometricAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Core/Services/BiometricAuthService.swift"; sourceTree = SOURCE_ROOT; };
+		4E5BE92FD46E57688B2961ED /* OwnerProfileService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Core/Services/OwnerProfileService.swift"; sourceTree = SOURCE_ROOT; };
+		E17AC46A8B515DCDB1747165 /* PersistenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Core/Services/PersistenceService.swift"; sourceTree = SOURCE_ROOT; };
+		14508DFB458451D9BADB4CD6 /* RentCollectionTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/App/RentCollectionTrackerApp.swift"; sourceTree = SOURCE_ROOT; };
+		C551B1479EAD5B1C8C93E9A9 /* TenantRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Repositories/TenantRepository.swift"; sourceTree = SOURCE_ROOT; };
+		AE0F5289BD3E509C88CB44A7 /* TenantRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Repositories/TenantRepositoryProtocol.swift"; sourceTree = SOURCE_ROOT; };
+		F72B71406F7C51EF8FE90C0F /* OwnerProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Models/OwnerProfile.swift"; sourceTree = SOURCE_ROOT; };
+		9A650D7070DF504EAAD3F320 /* PaymentRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Models/PaymentRecord.swift"; sourceTree = SOURCE_ROOT; };
+		ECC39D09445E5C4CB929DF95 /* PaymentStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Models/PaymentStatus.swift"; sourceTree = SOURCE_ROOT; };
+		15FB746C46A5541AB7810E05 /* Property.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Models/Property.swift"; sourceTree = SOURCE_ROOT; };
+		C3A4083FBBCE5D1793A616CA /* Tenant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Models/Tenant.swift"; sourceTree = SOURCE_ROOT; };
+		A54C1485137D5F48ADBFCD4A /* TenantDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/TenantDetails/TenantDetailViewModel.swift"; sourceTree = SOURCE_ROOT; };
+		31CA0BBA92ED5C2DA9A07829 /* PaymentHistoryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/TenantDetails/Views/PaymentHistoryListView.swift"; sourceTree = SOURCE_ROOT; };
+		F9A740BCCD7E53CAB48519D5 /* PaymentStatusActionSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/TenantDetails/Views/PaymentStatusActionSheet.swift"; sourceTree = SOURCE_ROOT; };
+		0DB4A38B4D25509397807584 /* TenantDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/TenantDetails/Views/TenantDetailView.swift"; sourceTree = SOURCE_ROOT; };
+		E8036825D9AA56A48F976859 /* TenantListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/TenantList/TenantListViewModel.swift"; sourceTree = SOURCE_ROOT; };
+		1436C13423B65F7689FB17C3 /* FilterChipView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/TenantList/Views/FilterChipView.swift"; sourceTree = SOURCE_ROOT; };
+		24E1F28C45E556CEA66A19C9 /* StatusBadgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/TenantList/Views/StatusBadgeView.swift"; sourceTree = SOURCE_ROOT; };
+		D8D7EE5AD0DF5072AD6CA65D /* TenantCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/TenantList/Views/TenantCardView.swift"; sourceTree = SOURCE_ROOT; };
+		B4F34515EB5651EB8B274849 /* TenantListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/TenantList/Views/TenantListView.swift"; sourceTree = SOURCE_ROOT; };
+		9D2FB99A8E7B589BBDC1B785 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/Dashboard/DashboardViewModel.swift"; sourceTree = SOURCE_ROOT; };
+		23447ED6CF925D58B2F14747 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/Dashboard/Views/DashboardView.swift"; sourceTree = SOURCE_ROOT; };
+		320890CA68DC57FAAA188DC9 /* MetricCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/Dashboard/Views/MetricCardView.swift"; sourceTree = SOURCE_ROOT; };
+		ACD341F1C7A25DB58684AD3D /* OwnerProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/Dashboard/Views/OwnerProfileView.swift"; sourceTree = SOURCE_ROOT; };
+		A1A1A1A10001000100000001 /* ChangePasswordSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/Dashboard/Views/ChangePasswordSheet.swift"; sourceTree = SOURCE_ROOT; };
+		A1A1A1A10001000100000002 /* EmailVerificationSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/Dashboard/Views/EmailVerificationSheet.swift"; sourceTree = SOURCE_ROOT; };
+		A1A1A1A10001000100000003 /* RegistrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/Authentication/Views/RegistrationView.swift"; sourceTree = SOURCE_ROOT; };
+		4E4F9ACB7AF653AF8B58E566 /* QuickActionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/Dashboard/Views/QuickActionView.swift"; sourceTree = SOURCE_ROOT; };
+		473E641936F65753905399B4 /* CustomTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/Common/CustomTextField.swift"; sourceTree = SOURCE_ROOT; };
+		2C38F696417055CFB9C0ABFA /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/Common/EmptyStateView.swift"; sourceTree = SOURCE_ROOT; };
+		9BA69901F007523DBA3F223F /* AddEditTenantViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/AddEditTenant/AddEditTenantViewModel.swift"; sourceTree = SOURCE_ROOT; };
+		ADE794660E875E80BB71AB51 /* AddTenantView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/AddEditTenant/Views/AddTenantView.swift"; sourceTree = SOURCE_ROOT; };
+		B00FD6DF541E5ABCA5389FB7 /* EditTenantView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/AddEditTenant/Views/EditTenantView.swift"; sourceTree = SOURCE_ROOT; };
+		75C9A040C0DD53C78C79D906 /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/Authentication/AuthViewModel.swift"; sourceTree = SOURCE_ROOT; };
+		280DFB34E17F561EB3DBEEA0 /* AuthenticationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/Authentication/Views/AuthenticationView.swift"; sourceTree = SOURCE_ROOT; };
+		50170FB9C38858CCA5EE5DD8 /* ManualLoginSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/Authentication/Views/ManualLoginSheet.swift"; sourceTree = SOURCE_ROOT; };
+		6968AF39041D5F3A95A8770E /* QRCodeScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RentCollectionTracker/Modules/Authentication/Views/QRCodeScannerView.swift"; sourceTree = SOURCE_ROOT; };
+		3D63819CA52258B09ADE4C30 /* DashboardViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/RentCollectionTrackerTests/DashboardViewModelTests.swift"; sourceTree = SOURCE_ROOT; };
+		E631874A77695876864F0B26 /* TenantModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/RentCollectionTrackerTests/TenantModelTests.swift"; sourceTree = SOURCE_ROOT; };
+		B773E266408552C4979FDEFB /* TenantRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/RentCollectionTrackerTests/TenantRepositoryTests.swift"; sourceTree = SOURCE_ROOT; };
+		DA276B5D6C03519FB5274B2A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "RentCollectionTracker/App/Info.plist"; sourceTree = SOURCE_ROOT; };
+		E4165B730EB65AC1AB47CD87 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "RentCollectionTracker/Assets.xcassets"; sourceTree = SOURCE_ROOT; };
+		C2DBF4EF9D605889B54F6416 /* RentCollectionTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RentCollectionTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CD0AF6416B43589AA8ECCB1D /* RentCollectionTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RentCollectionTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+/* Begin PBXBuildFile section */
+		F345C1959A295258AEBB616D /* AppConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = C15F71EB79735417847FE23A /* AppConstants.swift */; };
+		D1AC4AC156725290A02F9710 /* Color+Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8AB64B7F07F5AF0BA560921 /* Color+Theme.swift */; };
+		33F9B864ED4857AF8251D842 /* Date+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82A3157170FA5053847E487E /* Date+Extensions.swift */; };
+		4084A982A8D052909A928253 /* Double+Currency.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08BD93AEA4C85A0E9D3A4D0B /* Double+Currency.swift */; };
+		B1B1B1B10001000100000005 /* String+EnglishFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1A1A1A10001000100000005 /* String+EnglishFormatting.swift */; };
+		98EFAE4D58D159F09800D348 /* BiometricAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D44F73A0A5F50B4B393FAE1 /* BiometricAuthService.swift */; };
+		14A0D6C2A29B52E4AA81E2B0 /* OwnerProfileService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E5BE92FD46E57688B2961ED /* OwnerProfileService.swift */; };
+		8DD8116F203A5B7087453BD6 /* PersistenceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E17AC46A8B515DCDB1747165 /* PersistenceService.swift */; };
+		152CC69ECC0C56388B8CE4C0 /* RentCollectionTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14508DFB458451D9BADB4CD6 /* RentCollectionTrackerApp.swift */; };
+		B613FDDAA319538495A9E381 /* TenantRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = C551B1479EAD5B1C8C93E9A9 /* TenantRepository.swift */; };
+		517B1566483C52D685BEA46F /* TenantRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE0F5289BD3E509C88CB44A7 /* TenantRepositoryProtocol.swift */; };
+		764314FC808257E1AD17E6AB /* OwnerProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = F72B71406F7C51EF8FE90C0F /* OwnerProfile.swift */; };
+		55C40B58D6F951E3A55BCEE4 /* PaymentRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A650D7070DF504EAAD3F320 /* PaymentRecord.swift */; };
+		1A5ECBB43F5F51EC8E83A7D9 /* PaymentStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECC39D09445E5C4CB929DF95 /* PaymentStatus.swift */; };
+		2035A4E9326D54CE8A8DE018 /* Property.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15FB746C46A5541AB7810E05 /* Property.swift */; };
+		3339712D3D6253AAB5700CB4 /* Tenant.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3A4083FBBCE5D1793A616CA /* Tenant.swift */; };
+		472B8A7DC1CE54DEA9FD4C3B /* TenantDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A54C1485137D5F48ADBFCD4A /* TenantDetailViewModel.swift */; };
+		72E58CEA1F0A54DFB71CA97D /* PaymentHistoryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31CA0BBA92ED5C2DA9A07829 /* PaymentHistoryListView.swift */; };
+		AE3CBEEC20E45F2384A44D15 /* PaymentStatusActionSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9A740BCCD7E53CAB48519D5 /* PaymentStatusActionSheet.swift */; };
+		F2E3A8A3058251C199D0BEE8 /* TenantDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DB4A38B4D25509397807584 /* TenantDetailView.swift */; };
+		8DFC0467218B566DA403D839 /* TenantListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8036825D9AA56A48F976859 /* TenantListViewModel.swift */; };
+		FE09B5B240255090B1A3DDD5 /* FilterChipView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1436C13423B65F7689FB17C3 /* FilterChipView.swift */; };
+		244ADE14C4CA5336AFD0E658 /* StatusBadgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24E1F28C45E556CEA66A19C9 /* StatusBadgeView.swift */; };
+		D4A62ADA574E5C4DAFA7D6CC /* TenantCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8D7EE5AD0DF5072AD6CA65D /* TenantCardView.swift */; };
+		905D3102393D53AF8A6D46AA /* TenantListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4F34515EB5651EB8B274849 /* TenantListView.swift */; };
+		5E6CA8DE6C1F5123B859E367 /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D2FB99A8E7B589BBDC1B785 /* DashboardViewModel.swift */; };
+		72026C4649BD57C88DC04226 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23447ED6CF925D58B2F14747 /* DashboardView.swift */; };
+		88D9313CABD0555185C679F7 /* MetricCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 320890CA68DC57FAAA188DC9 /* MetricCardView.swift */; };
+		7B6DFBE5D6A059008A542B03 /* OwnerProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACD341F1C7A25DB58684AD3D /* OwnerProfileView.swift */; };
+		B1B1B1B10001000100000001 /* ChangePasswordSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1A1A1A10001000100000001 /* ChangePasswordSheet.swift */; };
+		B1B1B1B10001000100000002 /* EmailVerificationSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1A1A1A10001000100000002 /* EmailVerificationSheet.swift */; };
+		B1B1B1B10001000100000003 /* RegistrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1A1A1A10001000100000003 /* RegistrationView.swift */; };
+		4546E4E441E7534CA5A5AB9E /* QuickActionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E4F9ACB7AF653AF8B58E566 /* QuickActionView.swift */; };
+		2E82BBEE39EC5E239E6B6402 /* CustomTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 473E641936F65753905399B4 /* CustomTextField.swift */; };
+		0CF4D201AF955E80A61CD7B8 /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C38F696417055CFB9C0ABFA /* EmptyStateView.swift */; };
+		8B6E8C1B74615EF38DCC78C2 /* AddEditTenantViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BA69901F007523DBA3F223F /* AddEditTenantViewModel.swift */; };
+		D508B7A55F865F418CE07418 /* AddTenantView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADE794660E875E80BB71AB51 /* AddTenantView.swift */; };
+		5294C71E18AD5FA9853F3121 /* EditTenantView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00FD6DF541E5ABCA5389FB7 /* EditTenantView.swift */; };
+		491C6E4114965E2D8062DD45 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75C9A040C0DD53C78C79D906 /* AuthViewModel.swift */; };
+		EC503AFC767F5DDB89BF0CAD /* AuthenticationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 280DFB34E17F561EB3DBEEA0 /* AuthenticationView.swift */; };
+		FF5A27DD0DA657C1913D4817 /* ManualLoginSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50170FB9C38858CCA5EE5DD8 /* ManualLoginSheet.swift */; };
+		C1CF5D6ABB615B0EA23E4083 /* QRCodeScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6968AF39041D5F3A95A8770E /* QRCodeScannerView.swift */; };
+		C45E1B3CA35E5D3AB78218ED /* DashboardViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D63819CA52258B09ADE4C30 /* DashboardViewModelTests.swift */; };
+		50F3673127625DA69F993CCB /* TenantModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E631874A77695876864F0B26 /* TenantModelTests.swift */; };
+		3AC9E190C25D52FEA39A7D23 /* TenantRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B773E266408552C4979FDEFB /* TenantRepositoryTests.swift */; };
+		46A86383559E563580377349 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E4165B730EB65AC1AB47CD87 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+/* Begin PBXGroup section */
+		A47966CD30A75825A6C1CF8B /*  */ = {
+			isa = PBXGroup;
+			children = (
+				5E2D42B92CDF5FC4A0EE58C0 /* RentCollectionTracker */,
+				4C8D21763A905AC4896F3E7A /* Tests */,
+				575AC474E92155D9BDD6732A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5E2D42B92CDF5FC4A0EE58C0 /* RentCollectionTracker */ = {
+			isa = PBXGroup;
+			children = (
+				8573F6FD1CF151E4A2DAC2F4 /* Core */,
+				0B2EED04433053059C3C8C87 /* App */,
+				D61C53CC4C995C15824356D7 /* Repositories */,
+				2404AC2657C459BF940E6D63 /* Models */,
+				6D31C8DF0C345EF298FE745A /* Modules */,
+				E4165B730EB65AC1AB47CD87 /* Assets.xcassets */,
+			);
+			name = "RentCollectionTracker";
+			sourceTree = "<group>";
+		};
+		8573F6FD1CF151E4A2DAC2F4 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				B62F143DC48552BC8158D571 /* Constants */,
+				0904E50E19A8596EA20B7AFB /* Extensions */,
+				BF2A5393D3A35CEF92811C98 /* Services */,
+			);
+			name = "Core";
+			sourceTree = "<group>";
+		};
+		B62F143DC48552BC8158D571 /* Constants */ = {
+			isa = PBXGroup;
+			children = (
+				C15F71EB79735417847FE23A /* AppConstants.swift */,
+			);
+			name = "Constants";
+			sourceTree = "<group>";
+		};
+		0904E50E19A8596EA20B7AFB /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				F8AB64B7F07F5AF0BA560921 /* Color+Theme.swift */,
+				82A3157170FA5053847E487E /* Date+Extensions.swift */,
+				08BD93AEA4C85A0E9D3A4D0B /* Double+Currency.swift */,
+				A1A1A1A10001000100000005 /* String+EnglishFormatting.swift */,
+			);
+			name = "Extensions";
+			sourceTree = "<group>";
+		};
+		BF2A5393D3A35CEF92811C98 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				8D44F73A0A5F50B4B393FAE1 /* BiometricAuthService.swift */,
+				4E5BE92FD46E57688B2961ED /* OwnerProfileService.swift */,
+				E17AC46A8B515DCDB1747165 /* PersistenceService.swift */,
+			);
+			name = "Services";
+			sourceTree = "<group>";
+		};
+		0B2EED04433053059C3C8C87 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				14508DFB458451D9BADB4CD6 /* RentCollectionTrackerApp.swift */,
+				DA276B5D6C03519FB5274B2A /* Info.plist */,
+			);
+			name = "App";
+			sourceTree = "<group>";
+		};
+		D61C53CC4C995C15824356D7 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				C551B1479EAD5B1C8C93E9A9 /* TenantRepository.swift */,
+				AE0F5289BD3E509C88CB44A7 /* TenantRepositoryProtocol.swift */,
+			);
+			name = "Repositories";
+			sourceTree = "<group>";
+		};
+		2404AC2657C459BF940E6D63 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F72B71406F7C51EF8FE90C0F /* OwnerProfile.swift */,
+				9A650D7070DF504EAAD3F320 /* PaymentRecord.swift */,
+				ECC39D09445E5C4CB929DF95 /* PaymentStatus.swift */,
+				15FB746C46A5541AB7810E05 /* Property.swift */,
+				C3A4083FBBCE5D1793A616CA /* Tenant.swift */,
+			);
+			name = "Models";
+			sourceTree = "<group>";
+		};
+		6D31C8DF0C345EF298FE745A /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				5631E5D04AD05A57847B38D3 /* TenantDetails */,
+				F65962AD11285F409FE75685 /* TenantList */,
+				CF21A1CD80125396BD194353 /* Dashboard */,
+				9682C21486F25480B39B982F /* Common */,
+				8A99379D90A85F4FB9ED2F5D /* AddEditTenant */,
+				7E09C246DCC45987BB04D000 /* Authentication */,
+			);
+			name = "Modules";
+			sourceTree = "<group>";
+		};
+		5631E5D04AD05A57847B38D3 /* TenantDetails */ = {
+			isa = PBXGroup;
+			children = (
+				A54C1485137D5F48ADBFCD4A /* TenantDetailViewModel.swift */,
+				27648BBCFE35581D90160DDF /* Views */,
+			);
+			name = "TenantDetails";
+			sourceTree = "<group>";
+		};
+		27648BBCFE35581D90160DDF /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				31CA0BBA92ED5C2DA9A07829 /* PaymentHistoryListView.swift */,
+				F9A740BCCD7E53CAB48519D5 /* PaymentStatusActionSheet.swift */,
+				0DB4A38B4D25509397807584 /* TenantDetailView.swift */,
+			);
+			name = "Views";
+			sourceTree = "<group>";
+		};
+		F65962AD11285F409FE75685 /* TenantList */ = {
+			isa = PBXGroup;
+			children = (
+				E8036825D9AA56A48F976859 /* TenantListViewModel.swift */,
+				2302D287589C52CB8BDF50D7 /* Views */,
+			);
+			name = "TenantList";
+			sourceTree = "<group>";
+		};
+		2302D287589C52CB8BDF50D7 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				1436C13423B65F7689FB17C3 /* FilterChipView.swift */,
+				24E1F28C45E556CEA66A19C9 /* StatusBadgeView.swift */,
+				D8D7EE5AD0DF5072AD6CA65D /* TenantCardView.swift */,
+				B4F34515EB5651EB8B274849 /* TenantListView.swift */,
+			);
+			name = "Views";
+			sourceTree = "<group>";
+		};
+		CF21A1CD80125396BD194353 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				9D2FB99A8E7B589BBDC1B785 /* DashboardViewModel.swift */,
+				3D8327BEB35B5421BC4BC81A /* Views */,
+			);
+			name = "Dashboard";
+			sourceTree = "<group>";
+		};
+		3D8327BEB35B5421BC4BC81A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				23447ED6CF925D58B2F14747 /* DashboardView.swift */,
+				320890CA68DC57FAAA188DC9 /* MetricCardView.swift */,
+				ACD341F1C7A25DB58684AD3D /* OwnerProfileView.swift */,
+				A1A1A1A10001000100000001 /* ChangePasswordSheet.swift */,
+				A1A1A1A10001000100000002 /* EmailVerificationSheet.swift */,
+				4E4F9ACB7AF653AF8B58E566 /* QuickActionView.swift */,
+			);
+			name = "Views";
+			sourceTree = "<group>";
+		};
+		9682C21486F25480B39B982F /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				473E641936F65753905399B4 /* CustomTextField.swift */,
+				2C38F696417055CFB9C0ABFA /* EmptyStateView.swift */,
+			);
+			name = "Common";
+			sourceTree = "<group>";
+		};
+		8A99379D90A85F4FB9ED2F5D /* AddEditTenant */ = {
+			isa = PBXGroup;
+			children = (
+				9BA69901F007523DBA3F223F /* AddEditTenantViewModel.swift */,
+				6446CA918FE55F99B0979B2C /* Views */,
+			);
+			name = "AddEditTenant";
+			sourceTree = "<group>";
+		};
+		6446CA918FE55F99B0979B2C /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				ADE794660E875E80BB71AB51 /* AddTenantView.swift */,
+				B00FD6DF541E5ABCA5389FB7 /* EditTenantView.swift */,
+			);
+			name = "Views";
+			sourceTree = "<group>";
+		};
+		7E09C246DCC45987BB04D000 /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				75C9A040C0DD53C78C79D906 /* AuthViewModel.swift */,
+				5FA61A33C6315F5C9D911D6A /* Views */,
+			);
+			name = "Authentication";
+			sourceTree = "<group>";
+		};
+		5FA61A33C6315F5C9D911D6A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				280DFB34E17F561EB3DBEEA0 /* AuthenticationView.swift */,
+				50170FB9C38858CCA5EE5DD8 /* ManualLoginSheet.swift */,
+				6968AF39041D5F3A95A8770E /* QRCodeScannerView.swift */,
+				A1A1A1A10001000100000003 /* RegistrationView.swift */,
+			);
+			name = "Views";
+			sourceTree = "<group>";
+		};
+		4C8D21763A905AC4896F3E7A /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				900374E36A165585BC70694F /* RentCollectionTrackerTests */,
+			);
+			name = "Tests";
+			sourceTree = "<group>";
+		};
+		900374E36A165585BC70694F /* RentCollectionTrackerTests */ = {
+			isa = PBXGroup;
+			children = (
+				3D63819CA52258B09ADE4C30 /* DashboardViewModelTests.swift */,
+				E631874A77695876864F0B26 /* TenantModelTests.swift */,
+				B773E266408552C4979FDEFB /* TenantRepositoryTests.swift */,
+			);
+			name = "RentCollectionTrackerTests";
+			sourceTree = "<group>";
+		};
+		575AC474E92155D9BDD6732A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C2DBF4EF9D605889B54F6416 /* RentCollectionTracker.app */,
+				CD0AF6416B43589AA8ECCB1D /* RentCollectionTrackerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+/* Begin PBXSourcesBuildPhase section */
+		DD1711FE8588525A892465D1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F345C1959A295258AEBB616D /* AppConstants.swift in Sources */,
+				D1AC4AC156725290A02F9710 /* Color+Theme.swift in Sources */,
+				33F9B864ED4857AF8251D842 /* Date+Extensions.swift in Sources */,
+				4084A982A8D052909A928253 /* Double+Currency.swift in Sources */,
+				B1B1B1B10001000100000005 /* String+EnglishFormatting.swift in Sources */,
+				98EFAE4D58D159F09800D348 /* BiometricAuthService.swift in Sources */,
+				14A0D6C2A29B52E4AA81E2B0 /* OwnerProfileService.swift in Sources */,
+				8DD8116F203A5B7087453BD6 /* PersistenceService.swift in Sources */,
+				152CC69ECC0C56388B8CE4C0 /* RentCollectionTrackerApp.swift in Sources */,
+				B613FDDAA319538495A9E381 /* TenantRepository.swift in Sources */,
+				517B1566483C52D685BEA46F /* TenantRepositoryProtocol.swift in Sources */,
+				764314FC808257E1AD17E6AB /* OwnerProfile.swift in Sources */,
+				55C40B58D6F951E3A55BCEE4 /* PaymentRecord.swift in Sources */,
+				1A5ECBB43F5F51EC8E83A7D9 /* PaymentStatus.swift in Sources */,
+				2035A4E9326D54CE8A8DE018 /* Property.swift in Sources */,
+				3339712D3D6253AAB5700CB4 /* Tenant.swift in Sources */,
+				472B8A7DC1CE54DEA9FD4C3B /* TenantDetailViewModel.swift in Sources */,
+				72E58CEA1F0A54DFB71CA97D /* PaymentHistoryListView.swift in Sources */,
+				AE3CBEEC20E45F2384A44D15 /* PaymentStatusActionSheet.swift in Sources */,
+				F2E3A8A3058251C199D0BEE8 /* TenantDetailView.swift in Sources */,
+				8DFC0467218B566DA403D839 /* TenantListViewModel.swift in Sources */,
+				FE09B5B240255090B1A3DDD5 /* FilterChipView.swift in Sources */,
+				244ADE14C4CA5336AFD0E658 /* StatusBadgeView.swift in Sources */,
+				D4A62ADA574E5C4DAFA7D6CC /* TenantCardView.swift in Sources */,
+				905D3102393D53AF8A6D46AA /* TenantListView.swift in Sources */,
+				5E6CA8DE6C1F5123B859E367 /* DashboardViewModel.swift in Sources */,
+				72026C4649BD57C88DC04226 /* DashboardView.swift in Sources */,
+				88D9313CABD0555185C679F7 /* MetricCardView.swift in Sources */,
+				7B6DFBE5D6A059008A542B03 /* OwnerProfileView.swift in Sources */,
+				B1B1B1B10001000100000001 /* ChangePasswordSheet.swift in Sources */,
+				B1B1B1B10001000100000002 /* EmailVerificationSheet.swift in Sources */,
+				4546E4E441E7534CA5A5AB9E /* QuickActionView.swift in Sources */,
+				2E82BBEE39EC5E239E6B6402 /* CustomTextField.swift in Sources */,
+				0CF4D201AF955E80A61CD7B8 /* EmptyStateView.swift in Sources */,
+				8B6E8C1B74615EF38DCC78C2 /* AddEditTenantViewModel.swift in Sources */,
+				D508B7A55F865F418CE07418 /* AddTenantView.swift in Sources */,
+				5294C71E18AD5FA9853F3121 /* EditTenantView.swift in Sources */,
+				491C6E4114965E2D8062DD45 /* AuthViewModel.swift in Sources */,
+				EC503AFC767F5DDB89BF0CAD /* AuthenticationView.swift in Sources */,
+				FF5A27DD0DA657C1913D4817 /* ManualLoginSheet.swift in Sources */,
+				C1CF5D6ABB615B0EA23E4083 /* QRCodeScannerView.swift in Sources */,
+				B1B1B1B10001000100000003 /* RegistrationView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8D330F6A8A5554559374827E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C45E1B3CA35E5D3AB78218ED /* DashboardViewModelTests.swift in Sources */,
+				50F3673127625DA69F993CCB /* TenantModelTests.swift in Sources */,
+				3AC9E190C25D52FEA39A7D23 /* TenantRepositoryTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+/* Begin PBXResourcesBuildPhase section */
+		E2915E21D19955B88C1CB09A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46A86383559E563580377349 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+/* Begin PBXFrameworksBuildPhase section */
+		A6365659D05E5336A06CDD52 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9D728ECFA20B55E59220A470 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+/* Begin PBXNativeTarget section */
+		97A60383ECDB5B8FB4429680 /* RentCollectionTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 467376B174435AE9A4D8C191 /* Build configuration list for PBXNativeTarget "RentCollectionTracker" */;
+			buildPhases = (
+				DD1711FE8588525A892465D1 /* Sources */,
+				A6365659D05E5336A06CDD52 /* Frameworks */,
+				E2915E21D19955B88C1CB09A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RentCollectionTracker;
+			productName = RentCollectionTracker;
+			productReference = C2DBF4EF9D605889B54F6416 /* RentCollectionTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+/* Begin PBXContainerItemProxy section */
+		B747B16CB5205E87B09BB3B5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 734AB368A98A5203A4EBFCE2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 97A60383ECDB5B8FB4429680;
+			remoteInfo = RentCollectionTracker;
+		};
+/* End PBXContainerItemProxy section */
+/* Begin PBXTargetDependency section */
+		D7B88027A5425892BF094F9A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 97A60383ECDB5B8FB4429680 /* RentCollectionTracker */;
+			targetProxy = B747B16CB5205E87B09BB3B5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+/* Begin PBXNativeTarget section (tests) */
+		4BEA95B619DB53669CE7C574 /* RentCollectionTrackerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 83721E1BC01D51AEBFE71F7F /* Build configuration list for PBXNativeTarget "RentCollectionTrackerTests" */;
+			buildPhases = (
+				8D330F6A8A5554559374827E /* Sources */,
+				9D728ECFA20B55E59220A470 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D7B88027A5425892BF094F9A /* PBXTargetDependency */,
+			);
+			name = RentCollectionTrackerTests;
+			productName = RentCollectionTrackerTests;
+			productReference = CD0AF6416B43589AA8ECCB1D /* RentCollectionTrackerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+/* Begin PBXProject section */
+		734AB368A98A5203A4EBFCE2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					97A60383ECDB5B8FB4429680 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					4BEA95B619DB53669CE7C574 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = 97A60383ECDB5B8FB4429680;
+					};
+				};
+			};
+			buildConfigurationList = 9B0903C86AF353AF8CFBA0E0 /* Build configuration list for PBXProject "RentCollectionTracker" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A47966CD30A75825A6C1CF8B;
+			productRefGroup = 575AC474E92155D9BDD6732A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				97A60383ECDB5B8FB4429680 /* RentCollectionTracker */,
+				4BEA95B619DB53669CE7C574 /* RentCollectionTrackerTests */,
+			);
+		};
+/* End PBXProject section */
+/* Begin XCBuildConfiguration section */
+		A90464845C9A5A52B101A4DE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		3BE9B95055FF5FBEBB06960A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E363391848175CEAA961804B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_IDENTITY = "";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = RentCollectionTracker/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_SWIFT_FLAGS = "-Xfrontend -disable-sandbox";
+				PRODUCT_BUNDLE_IDENTIFIER = com.rentcollection.tracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+				UISUPPORTED_INTERFACE_ORIENTATIONS = "UIInterfaceOrientationPortrait";
+			};
+			name = Debug;
+		};
+		0CFC85C668465CC0AC43F521 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_IDENTITY = "";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = RentCollectionTracker/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_SWIFT_FLAGS = "-Xfrontend -disable-sandbox";
+				PRODUCT_BUNDLE_IDENTIFIER = com.rentcollection.tracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+				UISUPPORTED_INTERFACE_ORIENTATIONS = "UIInterfaceOrientationPortrait";
+			};
+			name = Release;
+		};
+		6969C19E0B885C7FA6E13B6A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				OTHER_SWIFT_FLAGS = "-Xfrontend -disable-sandbox";
+				PRODUCT_BUNDLE_IDENTIFIER = com.rentcollection.tracker.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RentCollectionTracker.app/RentCollectionTracker";
+			};
+			name = Debug;
+		};
+		5FB1B0CA62C458DC92BAB7EA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				OTHER_SWIFT_FLAGS = "-Xfrontend -disable-sandbox";
+				PRODUCT_BUNDLE_IDENTIFIER = com.rentcollection.tracker.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RentCollectionTracker.app/RentCollectionTracker";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+/* Begin XCConfigurationList section */
+		9B0903C86AF353AF8CFBA0E0 /* Build configuration list for PBXProject "RentCollectionTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A90464845C9A5A52B101A4DE /* Debug */,
+				3BE9B95055FF5FBEBB06960A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		467376B174435AE9A4D8C191 /* Build configuration list for PBXNativeTarget "RentCollectionTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E363391848175CEAA961804B /* Debug */,
+				0CFC85C668465CC0AC43F521 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83721E1BC01D51AEBFE71F7F /* Build configuration list for PBXNativeTarget "RentCollectionTrackerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6969C19E0B885C7FA6E13B6A /* Debug */,
+				5FB1B0CA62C458DC92BAB7EA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 734AB368A98A5203A4EBFCE2 /* Project object */;
+}
